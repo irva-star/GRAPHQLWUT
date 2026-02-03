@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "dev:frontend": "cd student-enrollment-system && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\""
+  }
+} 
